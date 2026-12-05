@@ -25,8 +25,8 @@
 [Codex](https://learn.chatgpt.com/docs/codex/cli) is OpenAI's coding agent. It reads your files, runs commands, and
 writes code in your terminal, your editor, or in the cloud. At WashU it comes with **ChatGPT Edu**.
 
-- **Codex is not approved for PHI or FERPA-protected data.** It isn't covered by WashU's business associate agreement
-  with OpenAI, even though ChatGPT Edu chat is.
+- **Codex is not approved for PHI or FERPA-protected data.** It has its own rules, separate from ChatGPT Edu chat.
+  See [ai.wustl.edu](https://ai.wustl.edu/) for current approvals.
 - **Sign in to the WashU ChatGPT Edu workspace** through WashU sign-in, and only after you've been granted Codex access. A personal ChatGPT account isn't covered by WashU's agreements, even if it uses your @wustl.edu email.
 - **Your working folder is your data boundary**, and **you're accountable for the code** it writes.
 
@@ -61,8 +61,8 @@ In the VS Code extension, open the Codex **profile menu** and confirm it shows t
 | Synthetic or properly de-identified test data | **Secrets:** `.env` files, keys, tokens, certificates |
 | Public datasets | **Controlled or export-restricted** code and data, and anything your IRB protocol, data use agreement, or sponsor bars from cloud processing |
 
-**Need AI help with PHI?** Use a tool that's approved for it, such as ChatGPT Edu chat or Claude Secure. See
-[ai.wustl.edu](https://ai.wustl.edu/) for the current list.
+**Need AI help with PHI?** Use a tool that's approved for it. See [ai.wustl.edu](https://ai.wustl.edu/) for the
+current list, and use the minimum data needed.
 
 ## Your working folder is your data boundary
 
@@ -105,9 +105,14 @@ And a few habits:
 |---|---|---|
 | You're accountable for generated code. Read it, test it, and keep unreviewed code out of production. Use `/review` for a second look, not as a substitute for yours. | Confirm a suggested package exists, is maintained, and has a suitable license. AI tools can suggest names that don't exist, and attackers register look-alikes. | An `AGENTS.md` in a cloned repo, a web page, an issue, or tool output can carry instructions. Read instruction files you didn't write, and add only MCP servers you trust. |
 
+## Two data habits
+
+- **Use the minimum data needed.** Give the tool only the files, rows, and fields the task requires, especially for anything you want to protect. Smaller is safer, and usually gives better answers.
+- **Delete chats, sessions, and cloud tasks when you're done.** Don't keep conversations or transcripts with sensitive context longer than you need them.
+
 ## Where your session data lives
 
-- **On your computer.** Session transcripts are saved under `~/.codex/sessions` (and `~/.codex/archived_sessions`), including what Codex read. There's no automatic time-based cleanup, so delete old sessions you no longer need. `[history] persistence = "none"` stops the separate `~/.codex/history.jsonl` file.
+- **On your computer.** Session transcripts are saved under `~/.codex/sessions` (and `~/.codex/archived_sessions`), including what Codex read. There's no automatic time-based cleanup, so **delete sessions when you're done** with the work. `[history] persistence = "none"` stops the separate `~/.codex/history.jsonl` file.
 - **At OpenAI.** When you sign in with ChatGPT Edu, Codex follows the WashU workspace's data retention settings, and Edu data isn't used to train OpenAI's models by default.
 - **Feedback can include your session.** `/feedback` can attach logs and the current session. Skip it on sensitive work (the template turns uploads off).
 - **Codex cloud** runs tasks on OpenAI's servers with a copy of your repository. The same data rules apply: no PHI, no student records, and don't add secrets to cloud environments unless a task needs them.
@@ -134,15 +139,15 @@ instruction file.** For more, see the [AGENTS.md guide](https://github.com/washu
 No. Codex isn't approved for PHI or FERPA-protected data. Use an approved tool, and talk to WashU IT before building
 anything that processes PHI.
 
-**ChatGPT Edu is approved for PHI. Why isn't Codex?**
-Codex isn't covered by WashU's business associate agreement with OpenAI. Treat it like a separate tool with
-stricter rules.
+**ChatGPT Edu chat and Codex have different rules. Why?**
+They're separate products with separate approvals. Treat Codex as its own tool with stricter rules, and check
+[ai.wustl.edu](https://ai.wustl.edu/) for what each one is approved for.
 
 **Can I use my own API key or a personal ChatGPT account?**
 Not for WashU work. Use the WashU ChatGPT Edu workspace after completing the Codex addendum. A personal account isn't covered, even with your @wustl.edu email.
 
 **How much does it cost?**
-See [OpenAI at WashU](https://it.washu.edu/openai) for current licensing.
+See [ai.wustl.edu](https://ai.wustl.edu/) and [OpenAI at WashU](https://it.washu.edu/openai) for current licensing and pricing.
 
 **Does Codex learn from my corrections?**
 Not between sessions. Put your conventions in `AGENTS.md`.
