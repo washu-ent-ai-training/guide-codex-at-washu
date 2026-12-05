@@ -13,6 +13,11 @@
 > [OpenAI at WashU](https://it.washu.edu/openai) and **[ai.wustl.edu](https://ai.wustl.edu/)**. If anything here
 > conflicts with policy, policy wins.
 
+> [!IMPORTANT]
+> **Personal accounts aren't covered, even with a @wustl.edu email.** An account you sign up for yourself isn't
+> protected by any WashU agreement. Use only the **WashU-managed workspace** you reach through WashU sign-in, and
+> remember that only specific tools and APIs are approved for PHI. Check **[ai.wustl.edu](https://ai.wustl.edu/)**.
+
 ---
 
 ## In one minute
@@ -22,7 +27,7 @@ writes code in your terminal, your editor, or in the cloud. At WashU it comes wi
 
 - **Codex is not approved for PHI or FERPA-protected data.** It isn't covered by WashU's business associate agreement
   with OpenAI, even though ChatGPT Edu chat is.
-- **Sign in with your WashU ChatGPT Edu account using your @wustl.edu email**, not a personal one, and only after you've been granted Codex access. A personal account doesn't carry WashU's data protections.
+- **Sign in to the WashU ChatGPT Edu workspace** through WashU sign-in, and only after you've been granted Codex access. A personal ChatGPT account isn't covered by WashU's agreements, even if it uses your @wustl.edu email.
 - **Your working folder is your data boundary**, and **you're accountable for the code** it writes.
 
 ## Getting access
@@ -41,11 +46,11 @@ npm install -g @openai/codex                         # any platform with Node.js
 # Windows: see https://learn.chatgpt.com/docs/codex/cli
 
 cd my-project
-codex login            # choose "Sign in with ChatGPT" and use your @wustl.edu email
+codex login            # choose "Sign in with ChatGPT" and pick the WashU ChatGPT Edu workspace
 codex login status     # confirm how you're signed in
 ```
 
-In the VS Code extension, open the Codex **profile menu** and confirm it shows your @wustl.edu account. If your browser is signed in to a personal ChatGPT account, sign out of it first or use a separate browser profile.
+In the VS Code extension, open the Codex **profile menu** and confirm it shows the WashU workspace, not a personal account. If your browser is signed in to a personal ChatGPT account, sign out of it first or use a separate browser profile.
 
 ## What can go in
 
@@ -134,7 +139,7 @@ Codex isn't covered by WashU's business associate agreement with OpenAI. Treat i
 stricter rules.
 
 **Can I use my own API key or a personal ChatGPT account?**
-Not for WashU work. Use your WashU ChatGPT Edu account (your @wustl.edu email) after completing the Codex addendum.
+Not for WashU work. Use the WashU ChatGPT Edu workspace after completing the Codex addendum. A personal account isn't covered, even with your @wustl.edu email.
 
 **How much does it cost?**
 See [OpenAI at WashU](https://it.washu.edu/openai) for current licensing.
