@@ -161,4 +161,4 @@ Not between sessions. Put your conventions in `AGENTS.md`.
 ---
 
 <p align="center"><sub><b>DRAFT</b> · WashU IT Enterprise AI · Washington University in St. Louis<br>
-This guide summarizes good practice. WashU policy and your agreements govern. Not affiliated with or endorsed by OpenAI.</sub></p>
+This guide summarizes good practice. WashU policy and your agreements govern. Not affiliated with or endorsed by OpenAI. For WashU internal use; see <a href="LICENSE">LICENSE</a>.</sub></p>
