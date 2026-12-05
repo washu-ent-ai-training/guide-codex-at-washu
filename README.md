@@ -112,7 +112,9 @@ And a few habits:
 
 Codex reads **`AGENTS.md`** at the start of every session: your build and test commands, conventions, and rules.
 Start from [`templates/AGENTS.md`](templates/AGENTS.md), or run `/init` and edit the result. Keep it short.
-For more, see the [AGENTS.md guide](https://github.com/washu-ent-ai-training/guide-agents-md).
+`AGENTS.md` is both Codex's native file and the shared standard other agents read, so the same file also works
+with Claude Code (add `@AGENTS.md` to its `CLAUDE.md`) and GitHub Copilot. **We recommend it as your project's one
+instruction file.** For more, see the [AGENTS.md guide](https://github.com/washu-ent-ai-training/guide-agents-md).
 
 ## Templates in this repository
 
