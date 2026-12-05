@@ -1,0 +1,29 @@
+# ~/.codex/config.toml: a careful starting point for WashU work with Codex.
+# Docs: https://learn.chatgpt.com/docs/config-file/config-basic
+# Top-level settings must come before any [section].
+
+sandbox_mode    = "workspace-write"   # edit and run only inside your project folder
+approval_policy = "on-request"        # ask before leaving the sandbox or using the network
+web_search      = "cached"            # pre-indexed results; less exposure to prompt injection
+
+# Sign in with ChatGPT (your WashU ChatGPT Edu workspace), not an API key.
+forced_login_method = "chatgpt"
+
+[sandbox_workspace_write]
+network_access = false                # the default; turn on per project only when needed
+
+# Keep secrets in your shell out of the commands Codex runs.
+[shell_environment_policy]
+inherit = "core"                      # pass a trimmed environment (use "all" if tools break)
+ignore_default_excludes = false       # drop variables whose names contain KEY, SECRET, or TOKEN
+
+# Don't keep a running history file (session folders under ~/.codex/sessions are separate).
+[history]
+persistence = "none"
+
+# Turn off feedback uploads and anonymous usage analytics.
+[feedback]
+enabled = false
+
+[analytics]
+enabled = false
